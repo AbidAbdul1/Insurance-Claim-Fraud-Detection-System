@@ -1,0 +1,19 @@
+feature,importance
+treatment type Surgery,0.43783156679737273
+treatment type Medication,0.43639356939844853
+treatment type Therapy,0.43364917592278335
+hospital type Clinic,0.3662047810346139
+hospital type Specialty,0.3656776969884839
+treatment type Emergency,0.29241256031356777
+hospital type Government,0.23109935974569784
+claim amount,0.22497667780927427
+hospital type Private,0.22238181264267906
+gender Other,0.21745762318074913
+gender Male,0.18224126291364115
+treatment type Diagnostic,0.1305539870611343
+chronic disease No,0.052192406431081736
+number of days admitted,0.04536218032612717
+gender Female,0.044460991416255945
+chronic disease Yes,0.042947775281927
+past claims,0.030256242609553764
+age,0.022184831065689224
